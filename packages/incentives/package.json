@@ -42,7 +42,7 @@
     "@acala-network/sdk-v2-types": "workspace:*",
     "@acala-network/wallet-v2": "workspace:*",
     "bn.js": "^5.2.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "tiny-invariant": "^1.3.3"
   },
   "devDependencies": {
